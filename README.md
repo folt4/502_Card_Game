@@ -68,7 +68,7 @@ This project demonstrates the practical implementation of:
 
 ## 👨‍💻 Contributors
 
-Add the names of all team members here.
+Aazar and Hassan Ali
 
 ## 📄 License
 
